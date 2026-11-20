@@ -58,7 +58,7 @@
     grid-template-columns: repeat(2, 1fr);
     gap: 35px;
     padding: 0 30px;
-    max-width: 1400px;
+    max-width: 1200px;
     margin: 0 auto;
     position: relative;
     z-index: 1;
